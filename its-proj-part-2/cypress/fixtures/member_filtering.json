@@ -1,0 +1,25 @@
+[
+  {
+    "firstName": "Martin",
+    "lastName": "Kováč",
+    "email": "martin.kovac92@gmail.com",
+    "team": "B muži",
+    "teamDate": "2025-05-05"
+  },
+  {
+    "firstName": "Lucia",
+    "lastName": "Novotná",
+    "email": "lucia.novotna88@outlook.com",
+    "team": "Dorost",
+    "teamDate": "2025-05-05"
+  },
+  {
+    "firstName": "Tomáš",
+    "lastName": "Král",
+    "email": "tomas.kral55@seznam.cz"
+  },
+  {
+    "firstName": "Tomáš",
+    "lastName": "Szombath"
+  }
+]

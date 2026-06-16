@@ -1,0 +1,34 @@
+{
+  "admin": {
+    "email": "admin@example.cz",
+    "password": "admin"
+  },
+  "admin2": {
+    "email": "admin2@example.cz",
+    "password": "admin2"
+  },
+  "trainer": {
+    "email": "trainer@example.cz",
+    "password": "TestTrainer123!",
+    "role": "TRAINER"
+  },
+  "member": {
+    "email": "member@example.cz",
+    "password": "TestMember123!",
+    "role": "MEMBER"
+  },
+  "committee": {
+    "email": "committee@example.cz",
+    "password": "TestCommittee123!",
+    "role": "COMMITTEE"
+  },
+  "player": {
+    "email": "player@example.cz",
+    "password": "TestPlayer123!",
+    "role": "PLAYER"
+  },
+  "no_role": {
+    "email": "no_role@example.cz",
+    "password": "TestNoRole123!"
+  }
+}

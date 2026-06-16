@@ -1,0 +1,9 @@
+[
+  { "email": "martin.mezei@gmail.com", "password": "heslo123", "role": "TRAINER", "shouldDelete": false, "isLegitScenario": true },
+  { "email": "martin.racek@gmail.com", "password": "heslo123", "role": "COMMITTEE", "shouldDelete": false, "isLegitScenario": true },
+  { "email": "janko.hrasko@seznam.com", "password": "heslo123", "role": "PLAYER", "shouldDelete": true, "isLegitScenario": true },
+  { "email": "testuser@example.cz", "password": "heslo123", "role": "PLAYER", "shouldDelete": true, "isLegitScenario": true },
+  { "email": "existujuci.uzivatel@example.cz", "password": "heslo123", "role": "MEMBER", "shouldDelete": true, "isLegitScenario": false },
+  { "email": "juraj.cechvala@gmail.com", "password": "heslo123", "role": "TRAINER", "shouldDelete": false, "isLegitScenario": false },
+  { "email": "ales.kubis@gmail.com", "password": "heslo123", "role": "COMMITTEE", "shouldDelete": false, "isLegitScenario": false }
+]

@@ -1,0 +1,6 @@
+[
+  { "name": "Tí lepší", "note": "Kategorie starší přípravky", "deleteAfter": true },
+  { "name": "Kolinany", "note": "TEMPO KOLON", "deleteAfter": true },
+  { "name": "Luzianky", "note": "4. liga", "deleteAfter": false },
+  { "name": "Horny Ohaj", "note": "5. liga", "deleteAfter": false }
+]
